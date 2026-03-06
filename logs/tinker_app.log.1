@@ -1,0 +1,86 @@
+2026-02-21 14:28:15,760 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 14:29:01,644 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 15:58:59,205 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:00:46,747 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:01:29,697 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:02:02,697 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:02:36,792 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:03:03,163 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:03:52,203 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:04:33,714 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:04:51,899 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:05:07,865 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:08:50,172 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:10:04,205 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:10:16,986 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:10:31,386 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/__init__.py:68]
+2026-02-21 16:10:49,971 ERROR: Exception on /register [POST] [in /mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py:875]
+Traceback (most recent call last):
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/routes.py", line 45, in register
+    if form.validate_on_submit():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask_wtf/form.py", line 86, in validate_on_submit
+    return self.is_submitted() and self.validate(extra_validators=extra_validators)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/form.py", line 330, in validate
+    return super().validate(extra)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/form.py", line 147, in validate
+    if not field.validate(self, extra):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/fields/core.py", line 234, in validate
+    stop_validation = self._run_validation_chain(form, chain)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/fields/core.py", line 254, in _run_validation_chain
+    validator(form, self)
+  File "/mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/forms.py", line 34, in validate_username
+    user= User.query.fliter_by(username=username.data).first()
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Query' object has no attribute 'fliter_by'. Did you mean: 'filter_by'?
+2026-02-21 16:12:05,295 ERROR: Exception on /register [POST] [in /mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py:875]
+Traceback (most recent call last):
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/routes.py", line 45, in register
+    if form.validate_on_submit():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/flask_wtf/form.py", line 86, in validate_on_submit
+    return self.is_submitted() and self.validate(extra_validators=extra_validators)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/form.py", line 330, in validate
+    return super().validate(extra)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/form.py", line 147, in validate
+    if not field.validate(self, extra):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/fields/core.py", line 234, in validate
+    stop_validation = self._run_validation_chain(form, chain)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Chapter13_Pagination/venv/lib/python3.12/site-packages/wtforms/fields/core.py", line 254, in _run_validation_chain
+    validator(form, self)
+  File "/mnt/c/Users/princ/Downloads/Chapter14_working-with-emails/app/forms.py", line 34, in validate_username
+    user= User.query.filter_by(username=username.data).first()
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Query' object has no attribute 'fliter_by'. Did you mean: 'filter_by'?

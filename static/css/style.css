@@ -1,0 +1,15 @@
+.hero-heading h1 {
+    margin: 60px;
+    color: rgb(177, 176, 176);
+}
+
+.hero-image img {
+    margin: 30px;
+    border-radius: 10px;
+}
+
+.hero-button {
+    padding: 30px;
+    font-size: 40px;
+    color: white;
+}

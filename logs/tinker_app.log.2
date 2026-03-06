@@ -1,0 +1,102 @@
+2026-01-31 16:08:29,536 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Desktop/CODING/Chapter12_ Error-Handling/app/__init__.py:66]
+2026-01-31 16:13:22,555 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Desktop/CODING/Chapter12_ Error-Handling/app/__init__.py:66]
+2026-01-31 16:13:37,580 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Desktop/CODING/Chapter12_ Error-Handling/app/__init__.py:66]
+2026-01-31 16:13:48,828 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Desktop/CODING/Chapter12_ Error-Handling/app/__init__.py:66]
+2026-01-31 16:20:34,730 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Desktop/CODING/Chapter12_ Error-Handling/app/__init__.py:66]
+2026-02-07 14:18:43,842 INFO: Tinker Full-stack App startup [in /mnt/c/Users/princ/Desktop/CODING/Chapter13_Pagination/app/__init__.py:66]
+2026-02-07 14:18:58,578 ERROR: Exception on /prince_prop [GET] [in /mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py:875]
+Traceback (most recent call last):
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask_login/utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter13_Pagination/app/routes.py", line 27, in prince_prop
+    next_url = url_for('index', page=posts.next_num) \
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/helpers.py", line 232, in url_for
+    return current_app.url_for(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'index' with values ['page']. Did you mean 'login' instead?
+2026-02-07 14:18:59,834 ERROR: Exception on /prince_prop [GET] [in /mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py:875]
+Traceback (most recent call last):
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask_login/utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter13_Pagination/app/routes.py", line 27, in prince_prop
+    next_url = url_for('index', page=posts.next_num) \
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/helpers.py", line 232, in url_for
+    return current_app.url_for(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'index' with values ['page']. Did you mean 'login' instead?
+2026-02-07 14:19:17,428 ERROR: Exception on /prince_prop [GET] [in /mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py:875]
+Traceback (most recent call last):
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask_login/utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter13_Pagination/app/routes.py", line 27, in prince_prop
+    next_url = url_for('index', page=posts.next_num) \
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/helpers.py", line 232, in url_for
+    return current_app.url_for(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/flask/app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/princ/Desktop/CODING/Chapter11_Assesment-project/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'index' with values ['page']. Did you mean 'login' instead?
